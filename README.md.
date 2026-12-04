@@ -1,0 +1,53 @@
+DEX Bank PLC – Banking Analytics Dashboard
+Project Overview
+An interactive banking analytics dashboard developed using Microsoft Power BI to monitor financial performance, analyze customer activities, evaluate loan portfolios, and identify potential business risks.
+
+The project demonstrates how data analytics can support informed decision-making in the banking sector.
+
+Business Objectives
+Monitor deposits and loan performance.
+Analyze loan defaults and outstanding balances.
+Evaluate customer segments and their contributions.
+Compare branch performance.
+Identify trends and opportunities for business improvement.
+
+Tools and Technologies
+Microsoft Power BI
+Power Query
+DAX
+Data Modelling
+Data Visualization
+
+Dashboard Features
+1. Executive Overview
+Provides a high-level summary of the bank’s financial performance through key performance indicators, including total deposits, total loans, outstanding loans, active customers, and default rate.
+
+2. Loan Performance
+Analyzes loan distribution, repayment performance, outstanding balances, and default trends.
+
+3. Customer Segmentation
+Examines customer categories, including Mass Market, Affluent, SME, and Corporate customers.
+
+4. Branch Performance
+Evaluates branch-level financial performance, deposits, loans, transactions, and default rates.
+
+Key Business Insights
+Total deposits: ₦157.46 million.
+Total loans: ₦118.52 million.
+Outstanding loans: ₦111.59 million.
+Active customers: 500.
+Loan default rate: 9%.
+
+Business Recommendations
+Strengthen loan monitoring and credit risk assessment.
+Investigate branches and customer segments with higher loan exposure.
+Develop strategies to improve customer retention.
+Identify opportunities to increase deposits.
+Monitor outstanding loans to improve repayment performance.
+
+Conclusion
+This project demonstrates the use of Power BI to transform banking data into meaningful insights that support financial performance monitoring, customer analysis, and risk management.
+
+Project Category: Data Analytics | Banking | Business Intelligence
+
+Developed using: Microsoft Power BI
