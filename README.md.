@@ -1,15 +1,21 @@
 DEX Bank PLC – Banking Analytics Dashboard
+
 Project Overview
-An interactive banking analytics dashboard developed using Microsoft Power BI to monitor financial performance, analyze customer activities, evaluate loan portfolios, and identify potential business risks.
+An interactive banking analytics dashboard developed using Microsoft Power BI to monitor financial performance, analyze customer activities, evaluate loan portfolios, and assess branch performance.
 
-The project demonstrates how data analytics can support informed decision-making in the banking sector.
+The project demonstrates how data analytics can transform banking data into meaningful business insights that support informed decision-making.
 
-Business Objectives
+Business Problem
+Banks need effective ways to monitor financial performance, understand customer behaviour, evaluate loan portfolios, and identify potential credit risks.
+
+This project addresses these challenges by providing an interactive dashboard for exploring key banking metrics and performance indicators.
+
+Project Objectives
 Monitor deposits and loan performance.
-Analyze loan defaults and outstanding balances.
-Evaluate customer segments and their contributions.
-Compare branch performance.
-Identify trends and opportunities for business improvement.
+Analyze outstanding loans and default rates.
+Understand customer segmentation and contributions.
+Evaluate branch-level performance.
+Identify financial trends and potential business risks.
 
 Tools and Technologies
 Microsoft Power BI
@@ -20,34 +26,53 @@ Data Visualization
 
 Dashboard Features
 1. Executive Overview
-Provides a high-level summary of the bank’s financial performance through key performance indicators, including total deposits, total loans, outstanding loans, active customers, and default rate.
+Provides a high-level summary of the bank’s financial performance through key performance indicators, including:
 
-2. Loan Performance
-Analyzes loan distribution, repayment performance, outstanding balances, and default trends.
+Total Deposits
+Total Loans
+Outstanding Loans
+Active Customers
+Loan Default Rate
 
-3. Customer Segmentation
-Examines customer categories, including Mass Market, Affluent, SME, and Corporate customers.
+2. Loan Performance Analysis
+Examines the bank’s loan portfolio, including:
 
-4. Branch Performance
-Evaluates branch-level financial performance, deposits, loans, transactions, and default rates.
+Loan distribution by status.
+Active, closed, and defaulted loans.
+Outstanding loan balances.
+Loan performance indicators.
+
+3. Branch-Level Analysis
+Provides detailed branch performance analysis through drill-through functionality, allowing users to investigate individual branches and examine their financial performance.
+
+4. Customer Segmentation
+Analyzes customers across four segments:
+
+Mass Market
+Affluent
+SME
+Corporate
+
+This analysis helps identify customer contributions and differences in financial performance across segments.
 
 Key Business Insights
-Total deposits: ₦157.46 million.
-Total loans: ₦118.52 million.
-Outstanding loans: ₦111.59 million.
-Active customers: 500.
-Loan default rate: 9%.
+Total Deposits: ₦157.46 million.
+Total Loans: ₦118.52 million.
+Outstanding Loans: ₦111.59 million.
+Active Customers: 500.
+Loan Default Rate: 9%.
 
 Business Recommendations
-Strengthen loan monitoring and credit risk assessment.
-Investigate branches and customer segments with higher loan exposure.
-Develop strategies to improve customer retention.
-Identify opportunities to increase deposits.
+Strengthen credit risk assessment and loan monitoring.
+Investigate customer segments with higher loan exposure.
+Develop strategies to increase customer deposits.
 Monitor outstanding loans to improve repayment performance.
+Use branch-level insights to identify opportunities for operational improvement.
 
 Conclusion
-This project demonstrates the use of Power BI to transform banking data into meaningful insights that support financial performance monitoring, customer analysis, and risk management.
+This project demonstrates the application of Power BI in banking analytics, combining financial performance monitoring, loan portfolio analysis, customer segmentation, and branch-level investigation to support data-driven business decisions.
 
 Project Category: Data Analytics | Banking | Business Intelligence
 
-Developed using: Microsoft Power BI
+Tool: Microsoft Power BI
+
